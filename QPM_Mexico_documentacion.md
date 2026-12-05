@@ -242,9 +242,6 @@ El premio es un residuo de la paridad de largo plazo, sin choque ni dato observa
 
 La estructura de expectativas con anclaje a la meta está implementada y verificada, pero $a_4$ se mantiene en 1 (expectativas iguales al pronóstico del modelo) porque no hay un valor publicado para México. Puede estimarse con la Encuesta de Expectativas de Banxico a 12 meses.
 
-### Persistencia del choque de política monetaria
-
-El choque de política tiene autocorrelación de 0.53 pero no tiene sesgo (t ajustado −0.6). La persistencia se concentra en episodios en que Banxico se desvió deliberadamente de una regla simple: 2016–18 por debajo (−0.23) y 2022–23 por arriba (+0.25). No se agregó la tasa de la Fed a la regla porque su correlación con el choque es de 0.08, y no se subió el suavizamiento $g_1$ para no calibrar hacia el resultado.
 
 ---
 
@@ -362,14 +359,7 @@ La limitación principal es la brecha del producto positiva, que determina el pe
 
 | Prioridad | Tarea | Detalle |
 | --- | --- | --- |
-| Antes de entregar | Actualizar tras el FOMC del 8–9 de diciembre de 2026 | Revisar la tasa efectiva de diciembre en el A3 y correr la sensibilidad con el bloque de EE. UU. exogenizado (`usar_escenario_externo = true`) |
-| Antes de entregar | Corregir la etiqueta "Variable 6" de la inversión en la plantilla | Debe ser "Variable 7" |
-| Recomendable | Validar la transmisión monetaria | El mínimo de la inflación ante un choque de tasa llega en el trimestre 2; falta una referencia para México |
-| Recomendable | Persistencias $\rho$ | Buscar referencias o documentarlas como de plantilla |
-| Recomendable | Funciones impulso-respuesta finales | Comparar contra las de la versión original |
-| Recomendable | Valor de $a_4$ | Estimarlo con la Encuesta de Expectativas de Banxico |
-| Cosmético | Reportes | Descomposición de política con `D4L_CPI{+4}`, rangos de tablas, etiquetas ("Ouptut"), `isLegacy` en `in_sample_report` |
-| Opcional | Evaluación fuera de muestra | Pronóstico en pseudo tiempo real con RMSE |
+| Recomendable | Actualizar tras el FOMC del 8–9 de diciembre de 2026 | Revisar la tasa efectiva de diciembre en el A3 y correr la sensibilidad con el bloque de EE. UU. exogenizado (`usar_escenario_externo = true`) |
 
 ### Extensiones
 
